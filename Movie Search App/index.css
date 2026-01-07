@@ -1,0 +1,130 @@
+/* ===============================
+   Global Reset & Base Styling
+   =============================== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+body {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #1d2671, #c33764);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 60px 20px;
+    color: #ffffff;
+}
+
+/* ===============================
+   Search Input
+   =============================== */
+input#movie {
+    width: 100%;
+    max-width: 420px;
+    padding: 14px 18px;
+    border-radius: 30px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background-color: #ffffff;
+    color: #333;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+input#movie::placeholder {
+    color: #999;
+}
+
+input#movie:focus {
+    transform: scale(1.02);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.25);
+}
+
+/* ===============================
+   Search Button
+   =============================== */
+button {
+    margin-top: 16px;
+    padding: 12px 32px;
+    border-radius: 30px;
+    border: none;
+    background: linear-gradient(135deg, #ff9800, #ff5722);
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.3);
+}
+
+button:active {
+    transform: scale(0.96);
+}
+
+/* ===============================
+   Movie Title
+   =============================== */
+#title {
+    margin-top: 40px;
+    font-size: 28px;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+/* ===============================
+   Movie Poster
+   =============================== */
+#poster {
+    margin-top: 20px;
+    width: 240px;
+    max-width: 100%;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.35);
+    transition: transform 0.3s ease;
+}
+
+#poster:hover {
+    transform: scale(1.05);
+}
+
+/* ===============================
+   Movie Details (Plot & Director)
+   =============================== */
+#plot,
+#director {
+    margin-top: 18px;
+    max-width: 650px;
+    text-align: center;
+    line-height: 1.7;
+    font-size: 15px;
+    color: #f1f1f1;
+    opacity: 0.95;
+}
+
+/* ===============================
+   Responsive Enhancements
+   =============================== */
+@media (max-width: 480px) {
+    #title {
+        font-size: 22px;
+    }
+
+    #poster {
+        width: 200px;
+    }
+
+    input#movie {
+        font-size: 14px;
+    }
+}
